@@ -1,6 +1,6 @@
 # 🌗 Theme Changer
 
-[live@](https://js-digital-clock-theta.vercel.app/)
+[live@](https://theme-changer-wine.vercel.app/)
 
 A simple and responsive **Theme Changer** built using **HTML, Tailwind CSS, and JavaScript**. This project allows users to switch seamlessly between **Light Mode** and **Dark Mode** with a single click. Along with changing the website's theme, the displayed image also updates dynamically to match the selected mode.
 
